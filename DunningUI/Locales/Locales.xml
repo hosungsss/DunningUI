@@ -1,0 +1,11 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/">
+    <Script file="DunningUI-enUS.lua"/>
+    <Script file="DunningUI-deDE.lua"/>
+    <Script file="DunningUI-esES.lua"/>
+    <Script file="DunningUI-frFR.lua"/>
+    <Script file="DunningUI-itIT.lua"/>
+    <Script file="DunningUI-ruRU.lua"/>
+    <Script file="DunningUI-zhCN.lua"/>
+    <Script file="DunningUI-zhTW.lua"/>
+    <Script file="DunningUI-koKR.lua"/>
+</Ui>

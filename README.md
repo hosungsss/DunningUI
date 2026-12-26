@@ -104,3 +104,4 @@ DunningUI/
 3.0.1은 Lua 5.1 모의 환경에서 검사했습니다. 실제 한밤 클라이언트에서 독수리 표시와 전투 중 보호 동작은 추가 확인이 필요합니다. [오류 제보](https://github.com/hosungsss/DunningUI/issues) 시 게임 빌드, 재현 순서, 오류 문구를 알려 주세요.
 
 Version 3.0.1 was tested with Lua 5.1 and simulated WoW APIs. Gryphon visibility and protected actions still need live-client verification. Please include your game build, reproduction steps and error text in [bug reports](https://github.com/hosungsss/DunningUI/issues).
+

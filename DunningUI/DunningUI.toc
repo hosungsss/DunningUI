@@ -1,0 +1,14 @@
+## Interface: 120107
+## IconTexture: Interface\AddOns\DunningUI\Media\Icon.tga
+## Title: DunningUI 3.0.1
+## Notes-koKR: 더닝UI 3.0.1 · 제작자 아즈샤라 호드 더닝 · 구글에서 ‘더닝UI’ 검색
+## Version: 3.0.1
+## Notes: Season 3 | Midnight 12.1.7 | Blizzard UI enhancements and optional classic layout.
+## Author: 아즈샤라 호드 더닝 (Dunning)
+## SavedVariables: DunningVariables, DunningUIData, DunningUISettings, DunningUIGold, DunningUISettingsPerCharacter, DunningUIErrorLog, DunningUIBeta2
+
+Libs\Load_Libraries.xml
+Locales\Locales.xml
+Modules\Classic.lua
+Modules\Control.lua
+DunningUI.lua
